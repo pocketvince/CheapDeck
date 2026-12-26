@@ -49,3 +49,7 @@ Logo: https://gemini.google/ch/overview/image-generation/
 
 ## Extra info
 I hesitated a lot about buying a Stream Deck, and when I finally saw what it actually looked like, I found it bulky, not practical to carry around, and the setup seemed complex... So I figured I might as well make a simplified version that runs on my old Huawei MediaPad T3 10 tablet (well... it takes 10 minutes to boot, and if the charger isn't plugged in, the battery dies in 20 minutes 😂... BUT it gets the job done!)
+
+## License
+
+MIT, see [LICENSE](LICENSE).
